@@ -8,7 +8,7 @@ each stage opens its own view. Layers are colour-coded bronze / silver / gold.
 Run:   streamlit run group02_jcf_analytics_app.py
 (Run the Bronze, Silver and Gold notebooks first and close their connections.)
 
-OWNERS:  Bronze view -> Member A | Silver view -> Member B | Gold view -> Member C
+OWNERS:  Bronze view -> Sha Morgan | Silver view -> Danielle Simpson | Gold view -> Michalea Banton
 """
 from pathlib import Path
 
