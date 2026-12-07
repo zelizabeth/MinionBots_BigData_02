@@ -48,6 +48,7 @@ The database file `group02_jcf.duckdb` is created automatically the first time B
 - **To start fresh**, delete `group02_jcf.duckdb` and run the notebooks again from Bronze.
 - Each notebook ends with `[CHECKPOINT]` lines showing the expected row counts, which is a quick way to check that everything ran correctly.
 - The `.duckdb` database file should not be committed to GitHub.
+- group02 - JCF Medallion Pipeline Validation Report.md contains validation checks oulined by the project requirements.
 
 ## Group members
 
